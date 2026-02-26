@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@plugin "tailwindcss-animate";
+
+@layer base {
+  html {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    background-color: transparent;
+  }
+
+  body {
+    background-color: transparent;
+  }
+
+  /* Make sure root is also transparent for overlay */
+  #root {
+    background-color: transparent;
+  }
+}
